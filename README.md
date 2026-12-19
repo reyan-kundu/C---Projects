@@ -42,7 +42,7 @@ TypeSpeed/
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/reyan-kundu/C---Projects.git
 cd TypeSpeed
 ```
 
