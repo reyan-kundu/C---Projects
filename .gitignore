@@ -1,0 +1,12 @@
+# Compiled programs
+*.exe
+typespeed
+
+# Object files
+*.o
+
+# Debug files
+*.out
+
+# IDE settings
+.vscode/
