@@ -6,7 +6,7 @@ This repository contains multiple projects developed using the C programming lan
 
 | Project | Description | Status |
 |---|---|---|
-| [Typing Speed Tester](./Typing-Speed-Tester/) | A terminal-based application that measures typing speed and accuracy using randomly selected words. | In Progress |
+| [TypeSpeed]([./Typing-Speed-Tester/](https://github.com/reyan-kundu/C---Projects/tree/main/TypeSpeed)) | A terminal-based application that measures typing speed and accuracy using randomly selected words. | Done |
 
 ## Repository Structure
 
